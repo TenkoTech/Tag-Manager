@@ -1,0 +1,73 @@
+{
+  "id": "tenko.workspace.fields",
+  "name": "Tag Manager",
+  "version": "0.20.0",
+  "description": "Arrange tags, groups and commands in Tag Manager.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "workspace": {
+      "widget": "view",
+      "surface": "fields",
+      "sources": [
+        "metadata"
+      ]
+    },
+    "widgets": [
+      {
+        "id": "view",
+        "label": "Tag Manager",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ],
+        "size": {
+          "width": 670,
+          "height": 500
+        }
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "editor-view",
+          "type": "select",
+          "label": "Tag Manager layout",
+          "description": "Standard is Tenko's own Tag Manager. Alphabetical puts the tag editor above the tags, in letter blocks with smaller pills. A personal copy can reorder the header, sidebar and tag menus, add an Organize with AI button and choose whether counts show.",
+          "default": "standard",
+          "options": [
+            {
+              "value": "standard",
+              "label": "Standard"
+            },
+            {
+              "value": "alphabetical",
+              "label": "Alphabetical"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "metadata-fields",
+      "description": "Organize tags and groups, inspect tag occurrences and manage tags in Tag Manager.",
+      "keywords": [
+        "tag manager",
+        "manage tags",
+        "tag groups",
+        "tag occurrences",
+        "organize tags"
+      ],
+      "domains": [
+        "vault",
+        "documents",
+        "navigation"
+      ]
+    }
+  }
+}

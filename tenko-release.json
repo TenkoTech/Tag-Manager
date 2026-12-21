@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.workspace.fields",
+  "tag": "v0.20.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8590,
+      "sha256": "9f3644b974ea8a961c1270559acc050a3f780452af5eed7147a39fa2b4c2ba63"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 215,
+      "sha256": "b7f4ac90dc05efb6afe5bdfad84e41ab382e7ce1ffdd3046d8ed1220074e25f5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2240,
+      "sha256": "ac57908a18ec918755a206075a60e6dce5876b5d99fd04e5071140a7356232c2"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1836,
+      "sha256": "68ee62b053c15283942d0383fee18ac3d3deb01250555484025eead95a9cfa55"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 148,
+      "sha256": "826907f57dd6c29fa371e7ba34f990144c40568654262017c31a80bc195cd703"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 41864,
+      "sha256": "75a1e66de8ef3650f079fdb1c3e4d0383c5d82f305571fc164d5495ec8c4e195"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 3387,
+      "sha256": "e3561cd2b5fead2505187a360af42865d770aa5c9397b7e23535c366a79a3f81"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "9571431eb3fb171113d57def0facc1cf13289abbf6e64cd40b08f8abbdba6b31.json",
+      "bytes": 60773,
+      "sha256": "9571431eb3fb171113d57def0facc1cf13289abbf6e64cd40b08f8abbdba6b31"
+    },
+    {
+      "path": "tenko.workspace.fields-0.20.0.tar.gz",
+      "bytes": 90197,
+      "sha256": "7a0b51587032e4b99c450408bd2e3ed10899a4ffbb4ee07ae7bdd52fc8671743"
+    }
+  ]
+}
