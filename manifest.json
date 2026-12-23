@@ -1,9 +1,24 @@
 {
   "id": "tenko.workspace.fields",
   "name": "Tag Manager",
-  "version": "0.20.0",
+  "version": "0.20.1",
   "description": "Arrange tags, groups and commands in Tag Manager.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "view.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "vault",
+      "metadata"
+    ],
+    "optional": [
+      "undo"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
